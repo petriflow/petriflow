@@ -2,11 +2,11 @@
 
 # Petriflow
 
-> Next-generation low code language.
+> Processes as objects. Models as software.
 
 - Easy to learn
-- Powerful
+- Natural addition to AI suite
 - Modern way to build an app
 
-[GitHub](https://github.com/netgrif/petriflow)
+[GitHub](https://github.com/petriflow/petriflow)
 [Learn more](#Petriflow)
